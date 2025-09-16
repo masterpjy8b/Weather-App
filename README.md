@@ -22,13 +22,4 @@ A small and clean Weather App that fetches current weather data by city using Op
 
 ## Notes
 - The app uses the OpenWeatherMap current weather API.
-- If you prefer, you can change `units=metric` to `units=imperial` for Fahrenheit.
-
----
-
-## راهنمای فارسی
-
-این یک اپ ساده وضعیت هوا است. برای کار کردن:
-1. از سایت OpenWeatherMap یک API Key رایگان بگیر.  
-2. در فایل `script.js` مقدار `YOUR_OPENWEATHERMAP_API_KEY` را با کلید خودت جایگزین کن.  
-3. فایل `index.html` را باز کن یا پروژه را روی GitHub Pages منتشر کن.
+- If you prefer, you can change `units=metric` to `units=imperial`
