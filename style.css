@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(135deg, #000000 0%, #8a0303 30%, #f39c12 60%, #0b3d0b 100%);
+  color:#fff;
+  padding:20px;
+}
+.card{
+  width:100%;
+  max-width:720px;
+  background: rgba(0,0,0,0.55);
+  border-radius:12px;
+  padding:24px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+h1{margin:0 0 6px 0; font-size:28px; color:gold}
+.sub{margin:0 0 18px 0; opacity:0.9}
+.controls{display:flex; gap:8px; margin-bottom:12px}
+#city{flex:1; padding:10px 12px; border-radius:8px; border:1px solid #333; background:#111; color:#fff}
+#btn{padding:10px 14px; border-radius:8px; border:none; background:gold; color:#000; cursor:pointer}
+#btn:hover{opacity:0.9}
+.result{margin-top:12px; padding:12px; border-radius:8px; background:rgba(255,255,255,0.04)}
+.result .big{font-size:22px; font-weight:700; margin:6px 0}
+.result .small{opacity:0.9; margin:4px 0}
+.hint{opacity:0.7}
+.note{margin-top:14px; opacity:0.85; font-size:13px}
+code{background:#111;padding:2px 6px;border-radius:4px;color:gold}
